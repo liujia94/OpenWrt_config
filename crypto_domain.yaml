@@ -1,5 +1,21 @@
 payload:
-
+#Tron  
+  - '+.tronlink.org'
+  - '+.tronscan.org'
+  - '+.tronscan.io'
+  - '+.trongrid.io'
+  - '+.tronstack.io'
+  - '+.tronads.io'
+  - '+.tron.network'
+  - '+.tronlink.gitbook.io'
+  - '+.list.efgshiefg.org'
+  - '+.apilist.tronscanapi.com'
+  - '+.tronnrg.com'
+  - '+.list.abcshiabc.org'
+  - '+.api.mixpanelink.org'
+#Tron_energy_rent
+  - '+.tronenergy.market'
+  - '+.tronsave.io'
 #Sun
   - '+.sun.io'
 #mining
